@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>TechZone - Inicio</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body { overflow-x: hidden; }
+    body {
+      background: linear-gradient(180deg, #1c002b 0%, #0a0a0a 100%);
+      color: #fff;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    header {
+      background: #29003f;
+      padding: 1rem;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 2.2rem;
+      color: #ff66cc;
+      text-shadow: 2px 2px #000;
+    }
+    nav {
+      background: #3c004f;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      padding: 0.8rem;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 0.4rem 0.8rem;
+      background: #600088;
+      border-radius: 10px;
+      transition: all 0.3s;
+    }
+    nav a:hover { background: #ff5cad; color: #000; }
+    .main { max-width: 1200px; margin: auto; padding: 2rem 1rem; }
+    .section-title { text-align: center; font-size: 2rem; color: #00f0ff; margin: 2rem 0 1rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.5rem; justify-items: center; }
+    .card { background: #1c0030; border: 2px solid #ff5cad55; border-radius: 12px; padding: 1rem; text-align: center; box-shadow: 0 0 15px #ff00cc55; transition: transform 0.3s, box-shadow 0.3s; max-width: 320px; width: 100%; }
+    .card img { width: 100%; border-radius: 10px; margin-bottom: 1rem; }
+    .card h3 { margin-bottom: 0.5rem; color: #ffddff; }
+    .card a { background: #ff5cad; color: #000; font-weight: bold; padding: 0.5rem 1rem; border-radius: 8px; text-decoration: none; transition: background 0.3s; }
+    .card a:hover { background: #ffa8e0; }
+    .footer { background: #1b1b1b; padding: 2rem 1rem; border-top: 4px solid #ff5cad; color: #fff; text-align: center; }
+    .description, .about { margin: 2rem 0; text-align: center; }
+    .description p, .about p { font-size: 1.2rem; line-height: 1.6; color: #ccc; max-width: 800px; margin: auto; }
+    .about h2 { font-size: 2rem; color: #ff66cc; margin-bottom: 1rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>TechZone – Donde la tecnología cobra vida</h1>
+  </header>
+  <nav>
+    <a href="index.html">Inicio</a>
+    <a href="productos.html">Productos</a>
+    <a href="servicios.html">Servicios</a>
+    <a href="ofertas.html">Ofertas</a>
+    <a href="solicitudes.html">Solicitudes</a>
+    <a href="compra.html">Compra</a>
+    <a href="contacto.html">Contacto</a>
+  </nav>
+  <div class="main">
+    <!-- Descripción -->
+    <section class="description">
+      <p>
+        Bienvenido a <strong>TechZone</strong>, tu destino para encontrar lo último en tecnología. 
+        Ofrecemos productos de alta calidad, desde PCs gamers hasta periféricos, diseñados para 
+        satisfacer tus necesidades tecnológicas. ¡Explora y descubre lo mejor de la innovación!
+      </p>
+    </section>
+
+    <!-- Productos destacados -->
+    <h2 class="section-title">Productos destacados</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="img/gaming-pc.jpg" alt="Gaming PC">
+        <h3>Gaming PC - Armadas</h3>
+        <a href="productos.html">Ver más</a>
+      </div>
+      <div class="card">
+        <img src="img/laptop.jpg" alt="Laptops">
+        <h3>Laptops</h3>
+        <a href="productos.html">Ver más</a>
+      </div>
+      <div class="card">
+        <img src="img/gpu.jpg" alt="Tarjetas gráficas">
+        <h3>Tarjetas gráficas</h3>
+        <a href="productos.html">Ver más</a>
+      </div>
+      <div class="card">
+        <img src="img/keyboard.jpg" alt="Teclados">
+        <h3>Periféricos</h3>
+        <a href="productos.html">Ver más</a>
+      </div>
+      <div class="card">
+        <img src="img/headset.jpg" alt="Auriculares">
+        <h3>Auriculares</h3>
+        <a href="productos.html">Ver más</a>
+      </div>
+      <div class="card">
+        <img src="img/monitor.jpg" alt="Monitores">
+        <h3>Monitores</h3>
+        <a href="productos.html">Ver más</a>
+      </div>
+    </div>
+
+    <!-- Quiénes somos -->
+    <section class="about">
+      <h2>Quiénes somos</h2>
+      <p>
+        En <strong>TechZone</strong>, somos apasionados por la tecnología. Nuestro objetivo es 
+        brindarte productos innovadores y un servicio excepcional. Nos enorgullece ser tu socio 
+        confiable en el mundo tecnológico, ayudándote a alcanzar tus metas y disfrutar de lo mejor 
+        que la tecnología tiene para ofrecer.
+      </p>
+    </section>
+  </div>
+  <footer class="footer">
+    <p>© 2025 TechZone. Todos los derechos reservados.</p>
+    <p>Síguenos en nuestras redes | Email: contacto@techzone.com</p>
+  </footer>
+</body>
+</html>
